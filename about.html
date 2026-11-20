@@ -125,12 +125,6 @@
     strong {
       color: var(--text);
     }
-    code {
-      background: var(--surface);
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 13px;
-    }
     footer {
       max-width: 800px;
       margin: 48px auto 0;
@@ -139,6 +133,13 @@
       font-size: 13px;
       color: var(--text-muted);
       text-align: center;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -159,8 +160,8 @@
   <main>
     <div class="hero">
       <p>
-        <strong>NotificationTimeline</strong> is an elegant, modern, open Android application designed to ensure you never miss a dismissed notification again.
-        Built with Android Jetpack Compose and Material 3, it organizes your incoming alerts into a clean timeline, clusters chat messages, extracts verification codes, and provides actionable insights—all while maintaining an uncompromising <strong>100% offline, zero-telemetry</strong> privacy standard.
+        <strong>NotificationTimeline</strong> is an elegant, modern utility designed to ensure you never miss a dismissed notification again.
+        It organizes incoming alerts into a clean timeline, clusters chat messages, extracts verification codes, and provides actionable insights—all while maintaining an uncompromising <strong>100% offline, zero-telemetry</strong> privacy standard.
       </p>
     </div>
 
@@ -168,7 +169,7 @@
     <div class="grid">
       <div class="feature-card">
         <h3>🔒 100% Offline Vault</h3>
-        <p>Zero internet permissions declared. No accounts, no telemetry, no tracking, and no cloud syncing. All data remains in your local sandbox.</p>
+        <p>Zero internet permissions declared. No accounts, no telemetry, no tracking, and no cloud syncing. All data remains exclusively on your device.</p>
       </div>
 
       <div class="feature-card">
@@ -178,47 +179,36 @@
 
       <div class="feature-card">
         <h3>🔑 Instant OTP &amp; 2FA Extraction</h3>
-        <p>Smart on-device regex detects one-time passcodes and verification numbers with instant 1-tap clipboard copying.</p>
+        <p>Smart on-device pattern matching detects one-time passcodes and verification numbers with instant 1-tap clipboard copying.</p>
       </div>
 
       <div class="feature-card">
         <h3>📊 Activity Trends &amp; Analytics</h3>
-        <p>Visual 24-hour bar charts, top notifying app breakdowns, hourly trends, and rich date filters (Today, Yesterday, Custom Range).</p>
+        <p>Visual 24-hour activity charts, top notifying app breakdowns, hourly trends, and rich date filters (Today, Yesterday, Custom Range).</p>
       </div>
 
       <div class="feature-card">
         <h3>🛡️ Biometric Security</h3>
-        <p>Hardware-backed BiometricPrompt app lock protecting sensitive notification history with fingerprint, face unlock, or screen pattern.</p>
+        <p>Hardware-backed device lock protecting sensitive notification history with fingerprint, face unlock, or screen pattern.</p>
       </div>
 
       <div class="feature-card">
-        <h3>📱 Glance Home Screen Widget</h3>
-        <p>Jetpack Glance home screen widget providing real-time notification feeds, quick OTP copy, and instant access to your timeline.</p>
+        <h3>📱 Home Screen Widget</h3>
+        <p>Interactive home screen widget providing real-time notification feeds, quick OTP copy, and instant access to your timeline.</p>
       </div>
     </div>
 
-    <h2 class="section-title">Architecture &amp; Technologies</h2>
-    <ul>
-      <li><strong>UI Toolkit:</strong> 100% Kotlin Jetpack Compose with Material 3 Adaptive styling.</li>
-      <li><strong>Navigation:</strong> Jetpack Navigation3 with type-safe routing.</li>
-      <li><strong>Local Storage:</strong> Encrypted SQLite database engine via Android Room with reactive Kotlin Coroutines &amp; StateFlow.</li>
-      <li><strong>Background Reliability:</strong> Android WorkManager automated 90-day retention cleanup.</li>
-      <li><strong>Picture-in-Picture:</strong> Dynamic PiP guidance overlay showing visual system settings navigation during setup.</li>
-    </ul>
-
-    <h2 class="section-title">Contact &amp; Source Code</h2>
+    <h2 class="section-title">Support &amp; Contact</h2>
     <p>
-      NotificationTimeline is actively maintained by <strong>lovelytingy</strong>.
+      For questions, assistance, or feedback regarding NotificationTimeline, please contact us directly:
     </p>
-    <ul>
-      <li><strong>GitHub Repository:</strong> <a href="https://github.com/lovelytingy/NotificationTimeline">github.com/lovelytingy/NotificationTimeline</a></li>
-      <li><strong>Documentation Hub:</strong> <a href="https://github.com/lovelytingy/NotificationTimelineDocs">github.com/lovelytingy/NotificationTimelineDocs</a></li>
-      <li><strong>Direct Inquiries:</strong> <a href="mailto:lovelytingy+notificationtimeline@gmail.com">lovelytingy+notificationtimeline@gmail.com</a></li>
-    </ul>
+    <p>
+      <strong>Support Email:</strong> <a href="mailto:lovelytingy+notificationtimeline@gmail.com">lovelytingy+notificationtimeline@gmail.com</a>
+    </p>
   </main>
 
   <footer>
-    &copy; 2026 NotificationTimeline. Crafted with care for Android users worldwide.
+    &copy; 2026 NotificationTimeline. Support: <a href="mailto:lovelytingy+notificationtimeline@gmail.com">lovelytingy+notificationtimeline@gmail.com</a>
   </footer>
 </body>
 </html>

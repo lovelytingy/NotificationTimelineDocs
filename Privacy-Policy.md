@@ -75,6 +75,5 @@ Because NotificationTimeline operates strictly offline without network access, w
 ## 7. Contact Information
 
 If you have questions, feedback, or concerns regarding your privacy:
-- **Email:** lovelytingy+notificationtimeline@gmail.com
-- **Source Code Repository:** [github.com/lovelytingy/NotificationTimeline](https://github.com/lovelytingy/NotificationTimeline)
+- **Support Email:** lovelytingy+notificationtimeline@gmail.com
 - **Hosted Policy:** [lovelytingy.github.io/NotificationTimelineDocs/privacy-policy.html](https://lovelytingy.github.io/NotificationTimelineDocs/privacy-policy.html)
