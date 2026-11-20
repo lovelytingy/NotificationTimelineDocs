@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - NotificationTimeline</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #5f6368;
+      --border: #e0e0e0;
+      --primary: #1976d2;
+      --primary-light: #e3f2fd;
+      --accent: #2e7d32;
+      --accent-light: #e8f5e9;
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #1e1e1e;
+        --card-bg: #252525;
+        --text: #e0e0e0;
+        --text-muted: #9e9e9e;
+        --border: #333333;
+        --primary: #90caf9;
+        --primary-light: #1e2a38;
+        --accent: #81c784;
+        --accent-light: #1b3820;
+        --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 0 16px 40px;
+    }
+    header {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .nav a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      margin-top: 8px;
+    }
+    main {
+      max-width: 800px;
+      margin: 28px auto 0;
+    }
+    .hero-card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .hero-card h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+    .pillar-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .pillar-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 32px 0 16px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+    }
+    p, ul {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: var(--text);
+    }
+    footer {
+      max-width: 800px;
+      margin: 48px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="index.html">← Overview</a>
+      <a href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="about.html">About</a>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      Application: <strong>NotificationTimeline</strong> (com.lovelytingy.NotificationTimeline)<br>
+      Effective Date: November 20, 2026 | Version: 1.0.0
+    </div>
+    <span class="badge">100% Offline &amp; On-Device Vault</span>
+  </header>
+
+  <main>
+    <div class="hero-card">
+      <h2>Privacy Guarantee</h2>
+      <p>
+        NotificationTimeline is engineered from the ground up on a <strong>zero-telemetry, zero-cloud architecture</strong>.
+        Your notification history, messages, verification codes, and personal analytics belong exclusively to you and
+        <strong>never leave your physical Android device</strong>.
+      </p>
+    </div>
+
+    <h2 class="section-title">5 Core Architectural Privacy Standards</h2>
+
+    <div class="pillar-card">
+      <h3>1. Zero INTERNET Permission</h3>
+      <p>
+        The <code>android.permission.INTERNET</code> permission is completely omitted from our application manifest.
+        The Android operating system kernel guarantees that NotificationTimeline cannot open network sockets, perform HTTP requests,
+        or transmit any data across the internet.
+      </p>
+    </div>
+
+    <div class="pillar-card">
+      <h3>2. Zero Tracking, Analytics, or Telemetry SDKs</h3>
+      <p>
+        We bundle <strong>no third-party tracking or advertising SDKs</strong>—no Firebase Analytics, no Firebase Crashlytics,
+        no Google AdMob, no Facebook SDK, and no telemetry trackers. Your application usage, device metrics, and notification interactions
+        are completely unmonitored.
+      </p>
+    </div>
+
+    <div class="pillar-card">
+      <h3>3. No Mandatory Account Registration</h3>
+      <p>
+        NotificationTimeline does not require account creation, login, email addresses, phone numbers, or passwords.
+        You have instant, 100% anonymous access to every feature from the moment the app is opened.
+      </p>
+    </div>
+
+    <div class="pillar-card">
+      <h3>4. No Cloud Backups or Sync by Default</h3>
+      <p>
+        We operate zero cloud servers and zero automatic cloud synchronization. Automated Android cloud backups of local app data
+        are disabled by default via <code>data_extraction_rules.xml</code> and <code>backup_rules.xml</code>.
+        You retain full data sovereignty to manually export or restore plain JSON/CSV backups through Android's native Storage Access Framework (SAF).
+      </p>
+    </div>
+
+    <div class="pillar-card">
+      <h3>5. Transparent Local Data Storage &amp; Automated Retention</h3>
+      <p>
+        All notifications (titles, content, application names, timestamps, and alert flags) are saved exclusively inside your device's
+        isolated application sandbox. Storage is transparently managed with an automated 90-day retention cleanup worker,
+        recycle bin recovery, and 1-tap manual database wipe tools.
+      </p>
+    </div>
+
+    <h2 class="section-title">Android Permissions Used &amp; Justification</h2>
+    <ul>
+      <li>
+        <strong>BIND_NOTIFICATION_LISTENER_SERVICE (Notification Listener Access):</strong> Required to detect and intercept incoming status bar notifications on-device. Used exclusively to log alert history, cluster chat conversations, extract verification codes, and calculate local trends.
+      </li>
+      <li>
+        <strong>POST_NOTIFICATIONS (Android 13+):</strong> Required to show persistent foreground status alerts, ensuring the Android operating system does not kill the background listener service.
+      </li>
+      <li>
+        <strong>RECEIVE_BOOT_COMPLETED:</strong> Allows NotificationTimeline to restart the background listener service automatically when your phone reboots.
+      </li>
+      <li>
+        <strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS:</strong> Optional permission that exempts the app from aggressive OEM task-killers to guarantee 24/7 background capture reliability.
+      </li>
+      <li>
+        <strong>USE_BIOMETRIC / USE_FINGERPRINT:</strong> Used to unlock the app vault using Android's hardware-backed BiometricPrompt. Biometric verification occurs entirely within the Android OS; the app never accesses or stores your biometric data.
+      </li>
+    </ul>
+
+    <h2 class="section-title">On-Device OTP &amp; 2FA Code Extraction</h2>
+    <p>
+      NotificationTimeline provides automated detection for One-Time Passwords (OTPs) and two-factor authentication codes.
+      Extraction is performed entirely on-device using local regular expression pattern matching. Codes are never analyzed by external AI services or cloud APIs.
+    </p>
+
+    <h2 class="section-title">User Rights &amp; Data Deletion</h2>
+    <p>
+      You have total control over your stored data:
+    </p>
+    <ul>
+      <li><strong>Individual Deletion:</strong> Swipe left on any alert to move it to the Recycle Bin.</li>
+      <li><strong>Recycle Bin Management:</strong> Permanently empty or restore deleted items at any time.</li>
+      <li><strong>Complete Data Wipe:</strong> Tap "Clear All Data" under Settings to instantaneously erase all stored history.</li>
+      <li><strong>Uninstallation:</strong> Uninstalling the app permanently purges all app database tables and files from your device.</li>
+    </ul>
+
+    <h2 class="section-title">Children's Privacy</h2>
+    <p>
+      Because NotificationTimeline operates strictly offline without network permissions, we do not knowingly collect or solicit any personal data from anyone, including children under the age of 13.
+    </p>
+
+    <h2 class="section-title">Contact Us</h2>
+    <p>
+      If you have questions, feedback, or concerns regarding your privacy or data handling, please reach out to:
+    </p>
+    <p>
+      <strong>Developer Contact:</strong> <a href="mailto:lovelytingy+notificationtimeline@gmail.com">lovelytingy+notificationtimeline@gmail.com</a><br>
+      <strong>Source Code Repository:</strong> <a href="https://github.com/lovelytingy/NotificationTimeline">github.com/lovelytingy/NotificationTimeline</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 NotificationTimeline. Built for privacy, transparency, and data ownership.
+  </footer>
+</body>
+</html>

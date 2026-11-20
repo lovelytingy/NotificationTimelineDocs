@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - NotificationTimeline</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #5f6368;
+      --border: #e0e0e0;
+      --primary: #1976d2;
+      --primary-light: #e3f2fd;
+      --accent: #2e7d32;
+      --accent-light: #e8f5e9;
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #1e1e1e;
+        --card-bg: #252525;
+        --text: #e0e0e0;
+        --text-muted: #9e9e9e;
+        --border: #333333;
+        --primary: #90caf9;
+        --primary-light: #1e2a38;
+        --accent: #81c784;
+        --accent-light: #1b3820;
+        --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 0 16px 40px;
+    }
+    header {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .nav a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    main {
+      max-width: 800px;
+      margin: 28px auto 0;
+    }
+    .hero {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 20px 0 32px;
+    }
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .feature-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 32px 0 14px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, ul {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: var(--text);
+    }
+    code {
+      background: var(--surface);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    footer {
+      max-width: 800px;
+      margin: 48px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="index.html">← Overview</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="about.html" style="text-decoration: underline;">About</a>
+    </div>
+    <h1>About NotificationTimeline</h1>
+    <div class="meta">
+      The automated, private notification vault for Android.
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p>
+        <strong>NotificationTimeline</strong> is an elegant, modern, open Android application designed to ensure you never miss a dismissed notification again.
+        Built with Android Jetpack Compose and Material 3, it organizes your incoming alerts into a clean timeline, clusters chat messages, extracts verification codes, and provides actionable insights—all while maintaining an uncompromising <strong>100% offline, zero-telemetry</strong> privacy standard.
+      </p>
+    </div>
+
+    <h2 class="section-title">Flagship Capabilities</h2>
+    <div class="grid">
+      <div class="feature-card">
+        <h3>🔒 100% Offline Vault</h3>
+        <p>Zero internet permissions declared. No accounts, no telemetry, no tracking, and no cloud syncing. All data remains in your local sandbox.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>💬 Conversation Grouping</h3>
+        <p>Automatically groups incoming messages from messaging apps (WhatsApp, Telegram, Instagram, Messages) into organized, expandable chat threads.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🔑 Instant OTP &amp; 2FA Extraction</h3>
+        <p>Smart on-device regex detects one-time passcodes and verification numbers with instant 1-tap clipboard copying.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📊 Activity Trends &amp; Analytics</h3>
+        <p>Visual 24-hour bar charts, top notifying app breakdowns, hourly trends, and rich date filters (Today, Yesterday, Custom Range).</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🛡️ Biometric Security</h3>
+        <p>Hardware-backed BiometricPrompt app lock protecting sensitive notification history with fingerprint, face unlock, or screen pattern.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📱 Glance Home Screen Widget</h3>
+        <p>Jetpack Glance home screen widget providing real-time notification feeds, quick OTP copy, and instant access to your timeline.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Architecture &amp; Technologies</h2>
+    <ul>
+      <li><strong>UI Toolkit:</strong> 100% Kotlin Jetpack Compose with Material 3 Adaptive styling.</li>
+      <li><strong>Navigation:</strong> Jetpack Navigation3 with type-safe routing.</li>
+      <li><strong>Local Storage:</strong> Encrypted SQLite database engine via Android Room with reactive Kotlin Coroutines &amp; StateFlow.</li>
+      <li><strong>Background Reliability:</strong> Android WorkManager automated 90-day retention cleanup.</li>
+      <li><strong>Picture-in-Picture:</strong> Dynamic PiP guidance overlay showing visual system settings navigation during setup.</li>
+    </ul>
+
+    <h2 class="section-title">Contact &amp; Source Code</h2>
+    <p>
+      NotificationTimeline is actively maintained by <strong>lovelytingy</strong>.
+    </p>
+    <ul>
+      <li><strong>GitHub Repository:</strong> <a href="https://github.com/lovelytingy/NotificationTimeline">github.com/lovelytingy/NotificationTimeline</a></li>
+      <li><strong>Documentation Hub:</strong> <a href="https://github.com/lovelytingy/NotificationTimelineDocs">github.com/lovelytingy/NotificationTimelineDocs</a></li>
+      <li><strong>Direct Inquiries:</strong> <a href="mailto:lovelytingy+notificationtimeline@gmail.com">lovelytingy+notificationtimeline@gmail.com</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    &copy; 2026 NotificationTimeline. Crafted with care for Android users worldwide.
+  </footer>
+</body>
+</html>
