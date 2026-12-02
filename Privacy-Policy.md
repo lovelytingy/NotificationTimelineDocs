@@ -2,7 +2,7 @@
 
 **Application:** NotificationTimeline (`com.lovelytingy.NotificationTimeline`)  
 **Effective Date:** November 20, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 2, 2026  
 **Developer Contact:** lovelytingy+notificationtimeline@gmail.com  
 
 ---
@@ -31,10 +31,10 @@ Your device metrics, usage patterns, and notification interactions are completel
 NotificationTimeline does not require account creation, login, email addresses, phone numbers, or passwords. You enjoy instant, completely anonymous access to every feature from the moment the app is launched.
 
 ### 4. No Cloud Backups or Sync by Default
-We operate zero cloud servers and zero automatic cloud synchronization. Automated Android cloud backups of local app data are explicitly disabled via `data_extraction_rules.xml` and `backup_rules.xml`. You retain total data sovereignty with optional, user-initiated manual plain JSON/CSV exports using Android's native Storage Access Framework (SAF).
+We operate zero cloud servers and zero automatic cloud synchronization. Automated Android cloud backups of local app data are explicitly disabled via `data_extraction_rules.xml` and `backup_rules.xml`. You retain total data sovereignty with optional, user-initiated manual `.ntbackup` (optionally AES-GCM passphrase-encrypted ZIP bundling JSON + attached images), JSON, or CSV exports using Android's native Storage Access Framework (SAF).
 
 ### 5. Transparent Local Data Storage & Automated Retention
-All notifications (titles, content, application package names, timestamps, and alert flags) are saved exclusively inside your device's isolated application sandbox. Storage is transparently maintained by an automated 90-day retention cleanup worker (WorkManager), recycle bin recovery, and 1-tap database wipe tools.
+All notifications (titles, content, edit/recall revisions, attached images, personal notes, reminder timestamps, muted channel lists, package names, and alert flags) are saved exclusively inside your device's isolated application sandbox. Storage is transparently maintained by an automated 90-day retention cleanup worker (WorkManager) that also removes orphaned image files, recycle bin recovery, and 1-tap database wipe tools.
 
 ---
 
@@ -43,16 +43,16 @@ All notifications (titles, content, application package names, timestamps, and a
 | Permission | Type | Purpose |
 | :--- | :--- | :--- |
 | `BIND_NOTIFICATION_LISTENER_SERVICE` | System Special Access | Intercepts status bar notifications on-device to log timeline history, cluster conversations, extract verification codes, and display trends. |
-| `POST_NOTIFICATIONS` | Runtime (Android 13+) | Displays ongoing foreground service alerts so Android does not terminate the background listener. |
+| `POST_NOTIFICATIONS` | Runtime (Android 13+) | Displays ongoing foreground service alerts and optional local reminder notifications you schedule on saved alerts. |
 | `RECEIVE_BOOT_COMPLETED` | Normal | Restarts the background listener service upon device reboot. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Special (Optional) | Exempts background logging from aggressive OEM task-killers for 24/7 reliability. |
 | `USE_BIOMETRIC` / `USE_FINGERPRINT` | Normal | Authenticates vault unlock via Android's hardware-backed `BiometricPrompt`. Biometrics are processed entirely by the OS; the app never accesses raw biometric data. |
 
 ---
 
-## 4. On-Device OTP & 2FA Code Extraction
+## 4. On-Device OTP, Tracking & Transaction Extraction
 
-NotificationTimeline provides automated detection for One-Time Passwords (OTPs) and two-factor authentication codes. Extraction is performed strictly on-device using local regular expression pattern matching. Codes are never analyzed by external AI services or cloud APIs.
+NotificationTimeline provides automated detection for One-Time Passwords (OTPs), two-factor authentication codes, package tracking numbers, currency transaction amounts, and email snippets. Extraction is performed strictly on-device using local regular expression pattern matching. Notification contents are never analyzed by external AI services or cloud APIs.
 
 ---
 

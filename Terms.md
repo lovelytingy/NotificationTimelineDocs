@@ -2,7 +2,7 @@
 
 **Application:** NotificationTimeline (`com.lovelytingy.NotificationTimeline`)  
 **Effective Date:** November 20, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 2, 2026  
 **Developer Contact:** lovelytingy+notificationtimeline@gmail.com  
 
 ---
@@ -24,7 +24,8 @@ NotificationTimeline is an on-device utility designed to capture, archive, searc
 Because all notification records, OTP verification codes, and messages are stored locally on your device:
 - You are solely responsible for maintaining physical and digital security over your device.
 - We strongly recommend enabling the built-in Biometric & Device Screen Lock feature within the app settings.
-- You are solely responsible for safely managing any manual backup files (JSON or CSV) that you export from the application.
+- You are solely responsible for safely managing any manual backup files (`.ntbackup`, JSON, or CSV) that you export from the application. Because the app runs completely offline with no servers, lost `.ntbackup` encryption passphrases cannot be recovered.
+- You may exclude specific apps or notification channels, or temporarily pause recording without revoking system access.
 
 ---
 

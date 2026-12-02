@@ -160,7 +160,7 @@
     <h1>Privacy Policy</h1>
     <div class="meta">
       Application: <strong>NotificationTimeline</strong> (com.lovelytingy.NotificationTimeline)<br>
-      Effective Date: November 20, 2026 | Version: 1.0.0
+      Effective Date: November 20, 2026 | Last Updated: December 2, 2026 | Version: 1.0.0
     </div>
     <span class="badge">100% Offline &amp; On-Device Vault</span>
   </header>
@@ -208,16 +208,17 @@
       <p>
         We operate zero cloud servers and zero automatic cloud synchronization. Automated Android cloud backups of local app data
         are disabled by default via <code>data_extraction_rules.xml</code> and <code>backup_rules.xml</code>.
-        You retain full data sovereignty to manually export or restore plain JSON/CSV backups through Android's native Storage Access Framework (SAF).
+        You retain full data sovereignty to manually export or restore passphrase-encrypted <code>.ntbackup</code> archives (with attached images)
+        as well as JSON/CSV backups through Android's native Storage Access Framework (SAF).
       </p>
     </div>
 
     <div class="pillar-card">
       <h3>5. Transparent Local Data Storage &amp; Automated Retention</h3>
       <p>
-        All notifications (titles, content, application names, timestamps, and alert flags) are saved exclusively inside your device's
-        isolated application sandbox. Storage is transparently managed with an automated 90-day retention cleanup worker,
-        recycle bin recovery, and 1-tap manual database wipe tools.
+        All notifications (titles, content, edit/recall revisions, attached images, personal notes, reminder timestamps, muted channel lists, and alert flags)
+        are saved exclusively inside your device's isolated application sandbox. Storage is transparently managed with an automated 90-day retention cleanup worker
+        that also removes orphaned image files, recycle bin recovery, and 1-tap manual database wipe tools.
       </p>
     </div>
 
@@ -227,7 +228,7 @@
         <strong>BIND_NOTIFICATION_LISTENER_SERVICE (Notification Listener Access):</strong> Required to detect and intercept incoming status bar notifications on-device. Used exclusively to log alert history, cluster chat conversations, extract verification codes, and calculate local trends.
       </li>
       <li>
-        <strong>POST_NOTIFICATIONS (Android 13+):</strong> Required to show persistent foreground status alerts, ensuring the Android operating system does not kill the background listener service.
+        <strong>POST_NOTIFICATIONS (Android 13+):</strong> Required to show persistent foreground status alerts and optional local reminder notifications you schedule on saved alerts.
       </li>
       <li>
         <strong>RECEIVE_BOOT_COMPLETED:</strong> Allows NotificationTimeline to restart the background listener service automatically when your phone reboots.
@@ -240,10 +241,11 @@
       </li>
     </ul>
 
-    <h2 class="section-title">On-Device OTP &amp; 2FA Code Extraction</h2>
+    <h2 class="section-title">On-Device OTP, Tracking &amp; Transaction Extraction</h2>
     <p>
-      NotificationTimeline provides automated detection for One-Time Passwords (OTPs) and two-factor authentication codes.
-      Extraction is performed entirely on-device using local regular expression pattern matching. Codes are never analyzed by external AI services or cloud APIs.
+      NotificationTimeline provides automated detection for One-Time Passwords (OTPs), two-factor authentication codes, package tracking numbers,
+      currency transaction amounts, and email snippets. Extraction is performed entirely on-device using local regular expression pattern matching.
+      Notification contents are never analyzed by external AI services or cloud APIs.
     </p>
 
     <h2 class="section-title">User Rights &amp; Data Deletion</h2>
