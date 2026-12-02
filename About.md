@@ -12,7 +12,7 @@
 - 🖼️ **Photos Gallery & Custom View Capture:** Captures attached images (including `DecoratedCustomViewStyle` custom notifications) with a dedicated Photos filter and 2-column gallery view.
 - ⏸️ **Channel Mute, Pause Mode & Notes:** Mute individual notification channels, temporarily pause recording, and attach personal notes or local reminders to saved alerts.
 - 📦 **Encrypted Portable Backups:** Export passphrase-encrypted `.ntbackup` archives (with photos), JSON, or CSV locally via Storage Access Framework.
-- 📊 **Activity Trends & Analytics:** Visual 24-hour activity charts, top notifying app breakdowns, hourly trends, and rich date filters (Today, Yesterday, Custom Range).
+- 📊 **Activity Trends & Analytics:** Switchable hourly & daily charts (Today, Yesterday, 7 Days, 30 Days, All Time), 7-day weekly rhythm heatmaps, period comparisons, smart content breakdowns, interactive top apps with per-channel mute, and shareable summaries.
 - 🛡️ **Biometric Security:** Hardware-backed device lock protecting sensitive notification history with fingerprint, face unlock, or screen pattern.
 - 📱 **Home Screen Widget:** Interactive home screen widget providing real-time notification feeds, quick OTP copy, and instant access to your timeline.
 
