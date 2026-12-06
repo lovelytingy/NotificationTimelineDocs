@@ -175,7 +175,7 @@
     <h1>Privacy Policy</h1>
     <div class="meta">
       Application: <strong>NotificationTimeline</strong> (com.lovelytingy.NotificationTimeline)<br>
-      Effective Date: November 20, 2026 | Last Updated: December 2, 2026 | Version: 1.0.0
+      Effective Date: November 20, 2026 | Last Updated: December 6, 2026 | Version: 1.0.0
     </div>
     <span class="badge">100% Offline &amp; On-Device Vault</span>
   </header>
@@ -193,11 +193,12 @@
     <h2 class="section-title">5 Core Architectural Privacy Standards</h2>
 
     <div class="pillar-card">
-      <h3>1. Zero INTERNET Permission</h3>
+      <h3>1. Strictly Offline Notification Vault (No App Data Transmitted)</h3>
       <p>
-        The <code>android.permission.INTERNET</code> permission is completely omitted from our application manifest.
-        The Android operating system kernel guarantees that NotificationTimeline cannot open network sockets, perform HTTP requests,
-        or transmit any data across the internet.
+        NotificationTimeline operates zero backend servers and makes zero network requests with your notification history, OTPs, or media.
+        While the merged release package includes <code>com.android.vending.BILLING</code> and <code>android.permission.INTERNET</code> via the
+        official Google Play Billing Library solely so Google Play Store can verify optional one-time Pro purchases, your notification vault itself
+        never sends or syncs any data off-device.
       </p>
     </div>
 
@@ -254,6 +255,9 @@
       <li>
         <strong>USE_BIOMETRIC / USE_FINGERPRINT:</strong> Used to unlock the app vault using Android's hardware-backed BiometricPrompt. Biometric verification occurs entirely within the Android OS; the app never accesses or stores your biometric data.
       </li>
+      <li>
+        <strong>com.android.vending.BILLING &amp; INTERNET (Google Play Billing):</strong> Included via the official Google Play Billing Library solely to process and verify optional one-time Pro purchases with Google Play Store. NotificationTimeline never uses network access to transmit notification history, messages, or analytics.
+      </li>
     </ul>
 
     <h2 class="section-title">On-Device OTP, Tracking &amp; Transaction Extraction</h2>
@@ -276,7 +280,7 @@
 
     <h2 class="section-title">Children's Privacy</h2>
     <p>
-      Because NotificationTimeline operates strictly offline without network permissions, we do not knowingly collect or solicit any personal data from anyone, including children under the age of 13.
+      Because NotificationTimeline operates zero developer servers and stores all notification data strictly on-device, we do not knowingly collect or solicit any personal data from anyone, including children under the age of 13.
     </p>
 
     <h2 class="section-title">Contact Us</h2>

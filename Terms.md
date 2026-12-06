@@ -31,7 +31,7 @@ Because all notification records, OTP verification codes, and messages are store
 
 ## 4. Privacy and Data Sovereignty
 
-Your privacy is paramount. As detailed in our [Privacy Policy](Privacy-Policy.md), NotificationTimeline does not declare the `INTERNET` permission, does not track you, and does not transmit data outside your physical device.
+Your privacy is paramount. As detailed in our [Privacy Policy](Privacy-Policy.md), NotificationTimeline does not track you, operates no backend servers, and never transmits your notification data outside your physical device (Google Play Billing only communicates with Google Play Store to verify optional Pro purchases).
 
 ---
 

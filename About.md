@@ -6,7 +6,7 @@
 
 ## Flagship Features
 
-- 🔒 **100% Offline Vault:** Zero internet permissions declared. No accounts, no telemetry, no tracking, and no cloud syncing. All data remains exclusively on your device.
+- 🔒 **Private Local Vault:** Your notification data never leaves your device. No accounts, no telemetry, no ads, no tracking, and no cloud syncing.
 - 💬 **Conversation Grouping & Edit History:** Automatically groups chat messages (WhatsApp, Telegram, Instagram, Messages) and preserves earlier text if a message is edited or recalled.
 - 🔑 **Smart Entity Extraction:** Detects OTPs, package tracking numbers, transaction amounts, and email addresses on-device with 1-tap clipboard copying.
 - 🖼️ **Photos Gallery & Custom View Capture:** Captures attached images (including `DecoratedCustomViewStyle` custom notifications) with a dedicated Photos filter and 2-column gallery view.

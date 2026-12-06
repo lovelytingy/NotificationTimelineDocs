@@ -2,7 +2,7 @@
 
 **Application:** NotificationTimeline (`com.lovelytingy.NotificationTimeline`)  
 **Effective Date:** November 20, 2026  
-**Last Updated:** December 2, 2026  
+**Last Updated:** December 6, 2026  
 **Developer Contact:** lovelytingy+notificationtimeline@gmail.com  
 
 ---
@@ -15,8 +15,8 @@ NotificationTimeline is built on an uncompromising **zero-telemetry, 100% on-dev
 
 ## 2. Five Core Architectural Privacy Standards
 
-### 1. Zero INTERNET Permission
-The `android.permission.INTERNET` permission is completely omitted from our `AndroidManifest.xml`. The Android OS kernel strictly prevents NotificationTimeline from creating network sockets, initiating HTTP/HTTPS requests, or transmitting any data over Wi-Fi or cellular networks.
+### 1. Strictly Offline Notification Vault (No App Data Transmitted)
+NotificationTimeline operates zero backend servers and makes zero network requests with your notification history, OTPs, or media. The official Google Play Billing Library merges `com.android.vending.BILLING` and `android.permission.INTERNET` into the release build solely so Google Play Store can verify optional one-time Pro purchases; your notification vault itself never transmits or syncs any data off-device.
 
 ### 2. Zero Tracking, Analytics, or Telemetry SDKs
 NotificationTimeline contains **no tracking, telemetry, or advertising SDKs**:
@@ -47,6 +47,7 @@ All notifications (titles, content, edit/recall revisions, attached images, pers
 | `RECEIVE_BOOT_COMPLETED` | Normal | Restarts the background listener service upon device reboot. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Special (Optional) | Exempts background logging from aggressive OEM task-killers for 24/7 reliability. |
 | `USE_BIOMETRIC` / `USE_FINGERPRINT` | Normal | Authenticates vault unlock via Android's hardware-backed `BiometricPrompt`. Biometrics are processed entirely by the OS; the app never accesses raw biometric data. |
+| `com.android.vending.BILLING` / `INTERNET` | Play Billing | Included via Google Play Billing Library solely to process and verify optional one-time Pro purchases with Google Play Store. Never used to transmit notification data. |
 
 ---
 
@@ -68,7 +69,7 @@ You retain full control over your stored history:
 
 ## 6. Children's Privacy
 
-Because NotificationTimeline operates strictly offline without network access, we do not collect or solicit personal data from anyone, including children under the age of 13.
+Because NotificationTimeline operates zero developer servers and stores all notification data strictly on-device, we do not collect or solicit personal data from anyone, including children under the age of 13.
 
 ---
 
